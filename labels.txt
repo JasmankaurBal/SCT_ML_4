@@ -1,0 +1,6 @@
+0 Hello
+1 Peace
+2 Please
+3 Yes
+4 okay
+5 I love you
